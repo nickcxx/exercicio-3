@@ -1,0 +1,26 @@
+<body>
+    <form method="post" action="/salario">
+
+            <label for="salario">Digite um numero</label><br>
+            <input type="text"  name="salario" id="salario" value="<%= valores.salario %>"><br>
+
+            <input type="submit" value="Calcular">
+    </form>
+    
+    <% if(retorno){ %>
+
+<h3>Resultado:</h3>
+
+<p>Salário antes: <%= retorno.salario.toFixed(2) %></p>
+<p>Percentual: <%= retorno.percentual %>%</p>
+<p>Aumento: <%= retorno.aumento.toFixed(2) %></p>
+<p>Novo Salário: <%= retorno.novoSalario.toFixed(2) %></p>
+
+<% } else { %>
+
+<h3>Não temos dados de retorno</h3>
+
+<% } %>
+
+
+</body>
